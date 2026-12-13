@@ -1,0 +1,1143 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --green: #173d32;
+    --deep: #102e26;
+    --cream: #f4f0e7;
+    --paper: #fffdf8;
+    --gold: #a18b68;
+    --muted: #68736b;
+    --line: #e4dfd5
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: #24352e;
+    font-family: 'DM Sans',sans-serif
+}
+
+a {
+    color: inherit
+}
+
+.site-header {
+    height: 78px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--paper);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid var(--line)
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .1em
+}
+
+.brand small {
+    display: block;
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: .16em;
+    margin-top: 5px
+}
+
+.brand-mark {
+    width: 39px;
+    height: 39px;
+    border: 1px solid var(--gold);
+    display: grid;
+    place-items: center;
+    color: var(--green);
+    font-family: Georgia,serif;
+    font-size: 17px
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px
+}
+
+.main-nav a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600
+}
+
+.main-nav a:hover,.main-nav a[aria-current=page] {
+    color: #a17d47
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: none;
+    font-size: 27px;
+    color: var(--green)
+}
+
+.hero {
+    min-height: 590px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--green);
+    overflow: hidden
+}
+
+.hero>img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .75
+}
+
+.hero:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,rgba(8,29,23,.88),rgba(8,29,23,.25))
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 760px;
+    padding: 85px 9%
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .19em;
+    color: var(--gold);
+    margin: 0 0 17px
+}
+
+.light {
+    color: #e2d2b5
+}
+
+.hero h1 {
+    font: 600 clamp(48px,7vw,84px)/1.02 'Playfair Display',serif;
+    margin: 0 0 22px;
+    letter-spacing: -.04em
+}
+
+.hero h1 em,.section-title em {
+    color: #d7c19a
+}
+
+.hero p:not(.eyebrow) {
+    max-width: 570px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #f2f1e9
+}
+
+.button {
+    display: inline-flex;
+    gap: 22px;
+    align-items: center;
+    margin-top: 20px;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700
+}
+
+.button-light {
+    background: var(--paper);
+    color: var(--green)
+}
+
+.wrap {
+    width: min(1100px,86%);
+    margin: auto
+}
+
+.intro {
+    padding: 85px 0;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 55px;
+    align-items: center
+}
+
+.intro h2,.section-title {
+    font: 600 clamp(34px,5vw,55px)/1.12 'Playfair Display',serif;
+    color: var(--green);
+    margin: 0 0 20px
+}
+
+.intro p:not(.eyebrow),.lead {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.95
+}
+
+.intro-image {
+    height: 330px;
+    width: 100%;
+    object-fit: cover
+}
+
+.section-menu {
+    padding: 30px 0 95px
+}
+
+.center {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 35px
+}
+
+.center>p:last-child {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px
+}
+
+.topic-card {
+    min-height: 240px;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    background: var(--green);
+    color: white
+}
+
+.topic-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    opacity: .68;
+    transition: transform .4s
+}
+
+.topic-card:hover img {
+    transform: scale(1.04)
+}
+
+.topic-card div {
+    position: absolute;
+    inset: auto 25px 23px
+}
+
+.topic-card h3 {
+    font: 600 30px 'Playfair Display',serif;
+    margin: 5px 0
+}
+
+.topic-card p {
+    font-size: 12px;
+    margin: 0
+}
+
+.page-hero {
+    padding: 75px 0 60px;
+    background: var(--green);
+    color: white
+}
+
+.page-hero .section-title {
+    color: white;
+    max-width: 800px
+}
+
+.page-hero .lead {
+    color: #d9e0da;
+    max-width: 760px
+}
+
+.content {
+    padding: 55px 0 85px
+}
+
+.content h2 {
+    font: 600 32px 'Playfair Display',serif;
+    color: var(--green);
+    margin: 0 0 15px
+}
+
+.content h3 {
+    font: 600 24px 'Playfair Display',serif;
+    color: var(--green);
+    margin: 12px 0
+}
+
+.content p,.content li {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted)
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+    margin: 30px 0
+}
+
+.info-card {
+    background: #f2efe7;
+    padding: 24px
+}
+
+.info-card img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover
+}
+
+.info-card p {
+    margin-bottom: 0
+}
+
+.feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin: 35px 0;
+    padding: 25px;
+    background: #f2efe7
+}
+
+.feature img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover
+}
+
+.feature.reverse img {
+    order: 2
+}
+
+.feature.reverse div {
+    order: 1
+}
+
+.pill {
+    display: inline-block;
+    background: #e6dece;
+    color: #66573f;
+    border-radius: 20px;
+    padding: 6px 11px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .08em
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    margin: 28px 0
+}
+
+.gallery button {
+    border: 0;
+    padding: 0;
+    background: none;
+    cursor: zoom-in
+}
+
+.gallery img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block
+}
+
+.accordion {
+    border-top: 1px solid var(--line);
+    padding: 17px 0
+}
+
+.accordion summary {
+    font-weight: 700;
+    color: var(--green);
+    cursor: pointer
+}
+
+.accordion p {
+    margin-bottom: 0
+}
+
+.callout {
+    padding: 25px 30px;
+    background: var(--green);
+    color: white;
+    margin: 35px 0
+}
+
+.callout p {
+    color: #e4e9e4
+}
+
+.callout h3 {
+    color: white
+}
+
+.source-list {
+    padding-left: 20px
+}
+
+.source-list a {
+    color: #496b5c;
+    overflow-wrap: anywhere
+}
+
+.site-footer {
+    background: var(--deep);
+    color: #d5ddd6;
+    padding: 30px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px
+}
+
+.site-footer p,.site-footer span {
+    font-size: 11px;
+    color: #a8b7ad
+}
+
+.back-top {
+    position: fixed;
+    right: 16px;
+    bottom: 18px;
+    border: 0;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+    padding: 20px
+}
+
+.lightbox.open {
+    display: flex
+}
+
+.lightbox img {
+    max-width: 95vw;
+    max-height: 85vh;
+    object-fit: contain
+}
+
+.lightbox button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border: 0;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 24px
+}
+
+@media(max-width: 700px) {
+    .site-header {
+    height: 68px;
+    padding: 0 5%
+}
+
+.menu-toggle {
+    display: block
+}
+
+.main-nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--paper);
+    padding: 20px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--line)
+}
+
+.main-nav.open {
+    display: flex
+}
+
+.hero {
+    min-height: 590px
+}
+
+.hero-content {
+    padding: 65px 7%
+}
+
+.wrap {
+    width: 88%
+}
+
+.intro {
+    grid-template-columns: 1fr;
+    padding: 65px 0;
+    gap: 25px
+}
+
+.intro-image {
+    height: 240px
+}
+
+.cards,.content-grid {
+    grid-template-columns: 1fr
+}
+
+.topic-card,.topic-card img {
+    height: 225px;
+    min-height: 225px
+}
+
+.page-hero {
+    padding: 55px 0 40px
+}
+
+.content {
+    padding: 38px 0 65px
+}
+
+.feature,.feature.reverse {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 12px
+}
+
+.feature.reverse img,.feature.reverse div {
+    order: initial
+}
+
+.feature img {
+    height: 220px
+}
+
+.gallery {
+    grid-template-columns: repeat(2,1fr)
+}
+
+.gallery img {
+    height: 145px
+}
+
+.site-footer {
+    display: block
+}
+
+.site-footer p {
+    margin: 12px 0
+}
+
+}
+
+/* =========================================================
+   AJUSTES CONSOLIDADOS DE DISEÑO RESPONSIVE
+   Fotografías y textos alineados en escritorio y móvil
+   ========================================================= */
+.brand-logo {
+    width: 39px;
+    height: 39px;
+    object-fit: contain;
+    display: block;
+    border: 1px solid var(--gold);
+    padding: 2px;
+    background: #fff
+}
+
+.return-home {
+    padding: 22px 0 0
+}
+
+.button-return {
+    background: var(--green);
+    color: #fff;
+    border: 1px solid var(--green);
+    transition: background .2s,transform .2s
+}
+
+.button-return:hover {
+    background: var(--deep);
+    transform: translateY(-1px)
+}
+
+.topic-card {
+    display: block;
+    cursor: pointer;
+    isolation: isolate
+}
+
+.topic-card:focus-visible,.main-nav a:focus-visible,.button-return:focus-visible {
+    outline: 3px solid #c39b5d;
+    outline-offset: 4px
+}
+
+.content p,.content li,.intro p,.lead,.topic-card p,.callout p {
+    text-align: justify
+}
+
+body,button,input,textarea,select {
+    font-family: 'DM Sans',sans-serif
+}
+
+h1,h2,h3,h4,.section-title,.content h2,.content h3 {
+    font-family: 'Playfair Display',Georgia,serif
+}
+
+.content p,.content li,.info-card p,.feature p {
+    font-family: 'DM Sans',sans-serif;
+    font-size: 14px;
+    line-height: 1.85
+}
+
+/* Tarjetas principales: columnas estables, sin centrado vertical que desplace fotos. */
+.content > .feature {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas: "photo copy";
+    align-items: start;
+    gap: clamp(20px,3vw,36px);
+    min-width: 0;
+    margin: 35px 0;
+    padding: clamp(18px,2.5vw,28px);
+    background: #f2efe7;
+}
+
+.content > .feature > img {
+    grid-area: photo;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: clamp(230px,26vw,330px);
+    margin: 0;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    object-position: center;
+    align-self: start;
+    cursor: zoom-in;
+    filter: brightness(1.04) contrast(1.04) saturate(1.03);
+}
+
+.content > .feature > div {
+    grid-area: copy;
+    min-width: 0;
+    width: 100%;
+    align-self: start;
+}
+
+.content > .feature > div > a {
+    display: inline-block;
+    max-width: 100%;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+.content > .feature.reverse {
+    grid-template-areas: "copy photo"
+}
+
+.content > .feature.reverse > img {
+    order: initial
+}
+
+.content > .feature.reverse > div {
+    order: initial
+}
+
+/* Tarjetas secundarias: imágenes con la misma proporción y sin deformación. */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    align-items: stretch;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.content-grid > .info-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    background: #f2efe7;
+    padding: 24px
+}
+
+.content-grid > .info-card > img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: clamp(190px,21vw,250px);
+    margin: 10px 0 12px;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    object-position: center;
+    cursor: zoom-in;
+    filter: brightness(1.04) contrast(1.04) saturate(1.03);
+}
+
+.info-card p {
+    margin-bottom: 0
+}
+
+.info-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #496b5c;
+    font-size: 13px;
+    font-weight: 700;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere
+}
+
+/* Galerías */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 14px;
+    margin: 28px 0
+}
+
+.gallery > button {
+    position: relative;
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    border: 0;
+    padding: 0;
+    background: #e9e6df;
+    cursor: zoom-in
+}
+
+.gallery > button > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(1.04) contrast(1.04) saturate(1.03);
+    transition: transform .25s
+}
+
+.gallery > button:hover > img {
+    transform: scale(1.035)
+}
+
+.gallery-label {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    max-width: calc(100% - 20px);
+    padding: 6px 9px;
+    border-radius: 18px;
+    background: #e6dece;
+    color: #514631;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-align: left
+}
+
+/* Galería cultural añadida */
+.culture-gallery {
+    margin: 48px 0 12px
+}
+
+.culture-gallery-heading {
+    max-width: 720px;
+    margin: 0 auto 24px;
+    text-align: center
+}
+
+.culture-gallery-heading h2 {
+    margin: 0 0 12px;
+    color: var(--green);
+    font: 600 clamp(28px,3.5vw,38px)/1.15 'Playfair Display',Georgia,serif
+}
+
+.culture-gallery-heading>p:last-child {
+    margin: 0;
+    color: var(--muted)
+}
+
+.culture-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 14px
+}
+
+.culture-gallery-grid button {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    border: 0;
+    padding: 0;
+    background: #e9e5dc;
+    cursor: zoom-in
+}
+
+.culture-gallery-grid img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(1.06) contrast(1.05) saturate(1.04);
+    transition: transform .3s
+}
+
+.culture-gallery-grid button:hover img {
+    transform: scale(1.04)
+}
+
+.culture-gallery-grid .gallery-label {
+    font-family: 'DM Sans',sans-serif;
+    font-size: 10px;
+    line-height: 1.3
+}
+
+.lightbox {
+    flex-direction: column;
+    gap: 14px
+}
+
+.lightbox-caption {
+    max-width: min(760px,90vw);
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6
+}
+
+.feature img,.info-card img,.intro-image {
+    cursor: zoom-in
+}
+
+/* En tablet y móvil se apilan las tarjetas para evitar columnas estrechas. */
+@media(max-width: 900px) {
+    .content > .feature,.content > .feature.reverse {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "photo" "copy";
+    align-items: stretch;
+    gap: 16px;
+    padding: 18px;
+}
+
+.content > .feature.reverse {
+    grid-template-areas: "photo" "copy"
+}
+
+.content > .feature > img {
+    height: auto;
+    max-height: none;
+    aspect-ratio: 16/10
+}
+
+.content-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr))
+}
+
+.culture-gallery-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr))
+}
+
+}
+
+@media(max-width: 700px) {
+    .site-header {
+    height: 68px;
+    padding: 0 5%
+}
+
+.brand-logo {
+    width: 36px;
+    height: 36px
+}
+
+.menu-toggle {
+    display: block
+}
+
+.main-nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--paper);
+    padding: 20px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--line)
+}
+
+.main-nav.open {
+    display: flex
+}
+
+.wrap {
+    width: 88%
+}
+
+.page-hero {
+    padding: 55px 0 40px
+}
+
+.content {
+    padding: 38px 0 65px
+}
+
+.content-grid {
+    grid-template-columns: minmax(0,1fr);
+    gap: 18px
+}
+
+.content-grid > .info-card {
+    padding: 18px
+}
+
+.content-grid > .info-card > img {
+    height: auto;
+    aspect-ratio: 4/3
+}
+
+.gallery {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px
+}
+
+.gallery-label {
+    left: 7px;
+    bottom: 7px;
+    font-size: 9px
+}
+
+.culture-gallery {
+    margin-top: 38px
+}
+
+.culture-gallery-heading {
+    text-align: left
+}
+
+.culture-gallery-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px
+}
+
+.culture-gallery-grid .gallery-label {
+    left: 7px;
+    bottom: 7px;
+    font-size: 9px
+}
+
+.site-footer {
+    display: block
+}
+
+.site-footer p {
+    margin: 12px 0
+}
+
+}
+
+/* =========================================================
+   GASTRONOMIA: distribución propia y estable para laptop
+   Todas las tarjetas principales mantienen imagen izquierda,
+   texto derecha y ambos comienzan alineados desde arriba.
+   ========================================================= */
+.gastronomia-page .content > article.feature,
+.gastronomia-page .content > article.feature.reverse {
+    display: grid !important;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr) !important;
+    grid-template-areas: "photo copy" !important;
+    align-items: start !important;
+    gap: clamp(22px, 3vw, 36px) !important;
+    width: 100%;
+    min-width: 0;
+    margin: 30px 0 !important;
+    padding: clamp(18px, 2.2vw, 28px) !important;
+}
+
+.gastronomia-page .content > article.feature > img,
+.gastronomia-page .content > article.feature.reverse > img {
+    grid-area: photo !important;
+    order: 0 !important;
+    display: block;
+    width: 100% !important;
+    min-width: 0;
+    max-width: 100%;
+    height: clamp(250px, 24vw, 320px) !important;
+    max-height: none;
+    margin: 0 !important;
+    aspect-ratio: 4 / 3;
+    object-fit: cover !important;
+    object-position: center;
+    align-self: start !important;
+}
+
+.gastronomia-page .content > article.feature > div,
+.gastronomia-page .content > article.feature.reverse > div {
+    grid-area: copy !important;
+    order: 0 !important;
+    align-self: start !important;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.gastronomia-page .content > article.feature h2 {
+    margin-top: 10px;
+    line-height: 1.18;
+}
+
+.gastronomia-page .content > article.feature p {
+    margin: 12px 0;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.gastronomia-page .content > article.feature a {
+    display: inline-block;
+    max-width: 100%;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+.gastronomia-page .content > .content-grid {
+    clear: both;
+    align-items: stretch;
+}
+
+.gastronomia-page .content > .content-grid > .info-card {
+    min-width: 0;
+    height: 100%;
+}
+
+.gastronomia-page .content > .content-grid > .info-card > img {
+    width: 100%;
+    height: clamp(190px, 20vw, 245px);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+.gastronomia-page .content > .gallery {
+    clear: both;
+}
+
+@media (max-width: 820px) {
+    .gastronomia-page .content > article.feature,
+  .gastronomia-page .content > article.feature.reverse {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "photo" "copy" !important;
+    gap: 16px !important;
+    margin: 22px 0 !important;
+    padding: 17px !important;
+}
+
+.gastronomia-page .content > article.feature > img,
+  .gastronomia-page .content > article.feature.reverse > img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none;
+    aspect-ratio: 16 / 10;
+}
+
+}
+
+@media (max-width: 700px) {
+    .gastronomia-page .content > article.feature,
+  .gastronomia-page .content > article.feature.reverse {
+    padding: 15px !important;
+}
+
+.gastronomia-page .content > .content-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.gastronomia-page .content > .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+}
+
+
+/* Botón para regresar al menú principal en páginas internas */
+.return-home {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 28px 16px 36px;
+    box-sizing: border-box;
+}
+.return-home .button-return {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: var(--green, #176b4d) !important;
+    color: #fff !important;
+    border: 1px solid var(--green, #176b4d);
+    text-decoration: none !important;
+    font-weight: 600;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+.return-home .button-return:hover {
+    background: var(--deep, #104b38) !important;
+    color: #fff !important;
+}
